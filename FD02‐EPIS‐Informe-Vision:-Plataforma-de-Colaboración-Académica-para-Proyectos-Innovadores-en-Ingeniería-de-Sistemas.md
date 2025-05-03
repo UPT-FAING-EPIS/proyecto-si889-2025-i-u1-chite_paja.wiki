@@ -28,17 +28,6 @@ Mary Luz Chura Ticona (2019065163)
 **2025**
 
  
-
-</center>
-<div style="page-break-after: always; visibility: hidden">\pagebreak</div>
-
-|CONTROL DE VERSIONES||||||
-| :-: | :- | :- | :- | :- | :- |
-|Versión|Hecha por|Revisada por|Aprobada por|Fecha|Motivo|
-|1\.0|MPV|ELV|ARV|10/10/2020|Versión Original|
-
-
-
 **Sistema Plataforma de Colaboración Académica para Proyectos Innovadores en Ingeniería de Sistemas**
 
 **Documento de Visión**
