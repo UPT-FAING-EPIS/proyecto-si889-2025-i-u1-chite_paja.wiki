@@ -314,19 +314,19 @@ Finalmente, la plataforma se presenta como una herramienta estratégica que pued
 
 # 13. RECOMENDACIONES
 
-## Integrar la plataforma PCAPIIS en el plan académico
+Integrar la plataforma PCAPIIS en el plan académico
 Se recomienda integrar la plataforma dentro del plan académico de la Escuela Profesional de Ingeniería de Sistemas, promoviendo su uso activo como herramienta de apoyo en cursos, seminarios y proyectos de investigación.
 
-## Fomentar la participación constante de estudiantes y docentes
+Fomentar la participación constante de estudiantes y docentes
 Es importante incentivar la participación activa mediante recompensas académicas como reconocimiento de proyectos destacados, certificaciones internas y difusión de iniciativas exitosas dentro y fuera de la universidad.
 
-## Establecer una política de actualización y mantenimiento continuo
+Establecer una política de actualización y mantenimiento continuo
 Se debe asegurar la funcionalidad y adaptabilidad tecnológica de la plataforma mediante actualizaciones periódicas, garantizando su escalabilidad y respuesta frente a nuevas demandas.
 
-## Promover la colaboración con instituciones externas
+Promover la colaboración con instituciones externas
 Fomentar la cooperación con empresas tecnológicas, universidades aliadas y comunidades de desarrolladores será clave para enriquecer los proyectos con experiencias reales del entorno profesional.
 
-## Implementar módulos de evaluación y retroalimentación dentro de la plataforma
+Implementar módulos de evaluación y retroalimentación dentro de la plataforma
 Es esencial incluir un sistema que permita a los usuarios recibir retroalimentación constructiva sobre sus propuestas, lo que facilitará la mejora continua de los proyectos académicos.
 
 Roadmap:
