@@ -285,7 +285,7 @@ La implementación se basa en tecnologías de bajo costo, centrando la inversió
 - Cumplimiento de normas como GDPR.
 - Cifrado de contraseñas y autenticación segura.
 
-# 10. Precedencia y Prioridad
+# 11. Precedencia y Prioridad
 
 ## Desarrollo de la arquitectura de la plataforma (Alta prioridad)
 Es esencial definir la estructura general del sistema, estableciendo los módulos clave como la autenticación de usuarios, los foros académicos, la gestión de recursos compartidos y las herramientas de interacción. Este paso es crucial para sentar las bases tecnológicas del proyecto.
@@ -302,7 +302,7 @@ Este módulo facilitará la publicación y categorización de recursos educativo
 ## Seguimiento y análisis de participación (Media prioridad)
 Una vez operativa, la plataforma debe incorporar indicadores para monitorear la actividad de los usuarios, permitiendo mejorar la experiencia y evaluar el impacto académico. Esta herramienta será esencial para medir el rendimiento y la efectividad de la plataforma.
 
-# 11. CONCLUSIONES
+# 12. CONCLUSIONES
 
 La implementación de la **Plataforma de Colaboración Académica para Proyectos Innovadores en Ingeniería de Sistemas (PCAPIIS)** responde a la necesidad de fortalecer el trabajo colaborativo y la difusión de iniciativas académicas y tecnológicas dentro de la Escuela Profesional de Ingeniería de Sistemas de la UPT.
 
@@ -312,7 +312,7 @@ La plataforma **PCAPIIS** ofrece una solución accesible y escalable que fomenta
 
 Finalmente, la plataforma se presenta como una herramienta estratégica que puede integrarse al ecosistema académico de la UPT, permitiendo una mayor proyección de los proyectos estudiantiles, fortaleciendo la cultura de innovación y mejorando la conexión entre la universidad y su entorno profesional.
 
-# 12. RECOMENDACIONES
+# 13. RECOMENDACIONES
 
 ## Integrar la plataforma PCAPIIS en el plan académico
 Se recomienda integrar la plataforma dentro del plan académico de la Escuela Profesional de Ingeniería de Sistemas, promoviendo su uso activo como herramienta de apoyo en cursos, seminarios y proyectos de investigación.
