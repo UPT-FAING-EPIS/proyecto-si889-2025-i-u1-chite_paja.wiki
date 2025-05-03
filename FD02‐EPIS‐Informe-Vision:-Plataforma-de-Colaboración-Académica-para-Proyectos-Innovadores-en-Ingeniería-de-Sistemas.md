@@ -287,47 +287,47 @@ La implementación se basa en tecnologías de bajo costo, centrando la inversió
 - Cumplimiento de normas como GDPR.
 - Cifrado de contraseñas y autenticación segura.
 
-== 10. Precedencia y Prioridad ==
+# 10. Precedencia y Prioridad
 
-=== - Desarrollo de la arquitectura de la plataforma (Alta prioridad): ===
+## Desarrollo de la arquitectura de la plataforma (Alta prioridad)
 Es esencial definir la estructura general del sistema, estableciendo los módulos clave como la autenticación de usuarios, los foros académicos, la gestión de recursos compartidos y las herramientas de interacción. Este paso es crucial para sentar las bases tecnológicas del proyecto.
 
-=== - Registro y gestión de usuarios (Alta prioridad): ===
+## Registro y gestión de usuarios (Alta prioridad)
 El sistema debe permitir la creación de perfiles para estudiantes, docentes y egresados, asegurando el acceso personalizado y seguro. Este paso es vital para habilitar las funciones de colaboración y personalización dentro de la plataforma.
 
-=== - Implementación de herramientas colaborativas (Alta prioridad): ===
+## Implementación de herramientas colaborativas (Alta prioridad)
 Se deben integrar funcionalidades como foros temáticos, mensajería interna, subida y descarga de documentos, y espacios para proyectos compartidos. Estas herramientas son el núcleo de la plataforma, permitiendo la interacción efectiva entre los usuarios.
 
-=== - Módulo de gestión de contenidos académicos (Media prioridad): ===
+## Módulo de gestión de contenidos académicos (Media prioridad)
 Este módulo facilitará la publicación y categorización de recursos educativos, como artículos, investigaciones, presentaciones, etc., fortaleciendo el intercambio de conocimientos entre los miembros de la comunidad académica.
 
-=== - Seguimiento y análisis de participación (Media prioridad): ===
+## Seguimiento y análisis de participación (Media prioridad)
 Una vez operativa, la plataforma debe incorporar indicadores para monitorear la actividad de los usuarios, permitiendo mejorar la experiencia y evaluar el impacto académico. Esta herramienta será esencial para medir el rendimiento y la efectividad de la plataforma.
 
-== 11. CONCLUSIONES ==
+# 11. CONCLUSIONES
 
-La implementación de la '''Plataforma de Colaboración Académica para Proyectos Innovadores en Ingeniería de Sistemas (PCAPIIS)''' responde a la necesidad de fortalecer el trabajo colaborativo y la difusión de iniciativas académicas y tecnológicas dentro de la Escuela Profesional de Ingeniería de Sistemas de la UPT.
+La implementación de la **Plataforma de Colaboración Académica para Proyectos Innovadores en Ingeniería de Sistemas (PCAPIIS)** responde a la necesidad de fortalecer el trabajo colaborativo y la difusión de iniciativas académicas y tecnológicas dentro de la Escuela Profesional de Ingeniería de Sistemas de la UPT.
 
 Se ha identificado una carencia de espacios digitales que promuevan el intercambio activo de conocimientos, experiencias y avances en proyectos, lo que limita el potencial de innovación, la integración entre estudiantes y docentes, y la visibilidad del talento académico.
 
-La plataforma '''PCAPIIS''' ofrece una solución accesible y escalable que fomenta la participación académica, la co-creación de contenido y la retroalimentación continua entre sus usuarios, contribuyendo directamente al desarrollo de competencias profesionales y a la mejora del aprendizaje autónomo y colaborativo.
+La plataforma **PCAPIIS** ofrece una solución accesible y escalable que fomenta la participación académica, la co-creación de contenido y la retroalimentación continua entre sus usuarios, contribuyendo directamente al desarrollo de competencias profesionales y a la mejora del aprendizaje autónomo y colaborativo.
 
 Finalmente, la plataforma se presenta como una herramienta estratégica que puede integrarse al ecosistema académico de la UPT, permitiendo una mayor proyección de los proyectos estudiantiles, fortaleciendo la cultura de innovación y mejorando la conexión entre la universidad y su entorno profesional.
 
-== 12. RECOMENDACIONES ==
+# 12. RECOMENDACIONES
 
-=== - Integrar la plataforma PCAPIIS en el plan académico: ===
+## Integrar la plataforma PCAPIIS en el plan académico
 Se recomienda integrar la plataforma dentro del plan académico de la Escuela Profesional de Ingeniería de Sistemas, promoviendo su uso activo como herramienta de apoyo en cursos, seminarios y proyectos de investigación.
 
-=== - Fomentar la participación constante de estudiantes y docentes: ===
+## Fomentar la participación constante de estudiantes y docentes
 Es importante incentivar la participación activa mediante recompensas académicas como reconocimiento de proyectos destacados, certificaciones internas y difusión de iniciativas exitosas dentro y fuera de la universidad.
 
-=== - Establecer una política de actualización y mantenimiento continuo: ===
+## Establecer una política de actualización y mantenimiento continuo
 Se debe asegurar la funcionalidad y adaptabilidad tecnológica de la plataforma mediante actualizaciones periódicas, garantizando su escalabilidad y respuesta frente a nuevas demandas.
 
-=== - Promover la colaboración con instituciones externas: ===
+## Promover la colaboración con instituciones externas
 Fomentar la cooperación con empresas tecnológicas, universidades aliadas y comunidades de desarrolladores será clave para enriquecer los proyectos con experiencias reales del entorno profesional.
 
-=== - Implementar módulos de evaluación y retroalimentación dentro de la plataforma: ===
+## Implementar módulos de evaluación y retroalimentación dentro de la plataforma
 Es esencial incluir un sistema que permita a los usuarios recibir retroalimentación constructiva sobre sus propuestas, lo que facilitará la mejora continua de los proyectos académicos.
 
