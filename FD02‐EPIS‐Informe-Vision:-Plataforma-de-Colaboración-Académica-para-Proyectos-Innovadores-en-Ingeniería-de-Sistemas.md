@@ -72,7 +72,7 @@ Este informe abarca el desarrollo y funcionalidad de la Plataforma de Colaboraci
 
 ## 1.5 Visión General
 
-Este documento describe el propósito, alcance, características y restricciones de la plataforma, junto con los perfiles de usuario y funcionalidades para la gestión y desarrollo de proyectos colaborativos académicos.
+Este documento describe el propósito, alcance, características y restricciones de la Plataforma de Colaboración Académica para Proyectos Innovadores en Ingeniería de Sistemas, junto con los perfiles de los usuarios involucrados y las funcionalidades requeridas para facilitar la gestión y desarrollo de proyectos colaborativos en el ámbito académico.
 
 ## 1.6 Posicionamiento
 
