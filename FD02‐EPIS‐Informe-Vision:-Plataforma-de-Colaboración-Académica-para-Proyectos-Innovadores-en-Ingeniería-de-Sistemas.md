@@ -1,7 +1,3 @@
-
-![roadmap](https://github.com/user-attachments/assets/ca9d21cf-6eb7-454f-87e9-caa665548429)
-<center>
-
 ![logo-upt](https://github.com/user-attachments/assets/eace747e-49e7-4fec-be32-7a67883385cc)
 
 **UNIVERSIDAD PRIVADA DE TACNA**
@@ -333,3 +329,6 @@ Fomentar la cooperación con empresas tecnológicas, universidades aliadas y com
 ## Implementar módulos de evaluación y retroalimentación dentro de la plataforma
 Es esencial incluir un sistema que permita a los usuarios recibir retroalimentación constructiva sobre sus propuestas, lo que facilitará la mejora continua de los proyectos académicos.
 
+Roadmap:
+
+![roadmap](https://github.com/user-attachments/assets/ce088f84-1b57-445a-8455-c4860c70ceac)
