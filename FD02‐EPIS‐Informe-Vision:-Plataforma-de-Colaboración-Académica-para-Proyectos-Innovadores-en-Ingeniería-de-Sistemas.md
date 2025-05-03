@@ -120,7 +120,7 @@ No existe una plataforma estructurada que facilite la colaboración académica y
 
 # 2. Entorno de usuario
 
-La plataforma será utilizada por estudiantes, docentes, investigadores y empresas interesadas en innovación tecnológica y colaboración académica.
+La Plataforma de Colaboración Académica para Proyectos Innovadores en Ingeniería de Sistemas estará dirigida a diversos actores dentro y fuera del ámbito académico. Será utilizada por estudiantes, docentes e investigadores para gestionar y desarrollar proyectos colaborativos, así como por empresas e instituciones interesadas en la innovación tecnológica y la vinculación con la comunidad académica.
 
 ---
 
@@ -181,11 +181,13 @@ La plataforma será utilizada por estudiantes, docentes, investigadores y empres
 
 ## 5.1. Perspectiva del Producto
 
-La Plataforma de Colaboración Académica para Proyectos Innovadores en Ingeniería de Sistemas (**PCAPIIS**) es una herramienta estratégica que impulsa la innovación y la colaboración en el entorno universitario. Centraliza la gestión de proyectos académicos e integra a estudiantes, docentes y profesionales, mejorando la formación académica y fortaleciendo el vínculo universidad-industria.
+La Plataforma de Colaboración Académica para Proyectos Innovadores en Ingeniería de Sistemas (PCAPIIS) se presenta como una herramienta estratégica para potenciar la innovación y el trabajo colaborativo dentro del entorno universitario. Al centralizar la gestión de proyectos académicos y facilitar la interacción entre estudiantes, docentes y profesionales externos, esta plataforma no solo promueve la calidad en la formación académica, sino que también fortalece el vínculo entre la universidad y el entorno productivo.
+Además, el sistema permitirá visibilizar los proyectos desarrollados por los estudiantes, generando una vitrina de talento que podrá ser consultada por empresas e instituciones interesadas en soluciones tecnológicas, lo que mejora la empleabilidad de los egresados y posiciona a la Escuela Profesional de Ingeniería de Sistemas (EPIS) de la UPT como un referente en formación aplicada e innovación académica
 
-La plataforma visibiliza los proyectos estudiantiles, creando una vitrina de talento consultable por empresas e instituciones, lo que mejora la empleabilidad de los egresados y posiciona a la EPIS de la UPT como líder en innovación académica.
 
 ## 5.2. Resumen de Capacidades
+
+La Plataforma de Colaboración Académica PCAPIIS está diseñada para potenciar el trabajo conjunto entre estudiantes, docentes e investigadores, brindando las siguientes capacidades clave:
 
 - **Gestión de Proyectos Académicos**  
   Registro, organización y seguimiento de proyectos, facilitando planificación y cumplimiento de objetivos.
